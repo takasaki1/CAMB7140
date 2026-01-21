@@ -1,0 +1,3 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	raw_data | SRR8668758	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668758_fastqc.zip
+FastQC	all_sections	raw_data | SRR8668771	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668771_fastqc.zip

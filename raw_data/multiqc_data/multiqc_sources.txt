@@ -1,0 +1,23 @@
+Module	Section	Sample Name	Source
+Kallisto	all_sections	SRR8668755_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668755_10K_subsample_mapped.log
+Kallisto	all_sections	SRR8668756_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668756_10K_subsample_mapped.log
+Kallisto	all_sections	SRR8668757_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668757_10K_subsample_mapped.log
+Kallisto	all_sections	SRR8668758_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668758_10K_subsample_mapped.log
+Kallisto	all_sections	SRR8668759_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668759_10K_subsample_mapped.log
+Kallisto	all_sections	SRR8668769_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668769_10K_subsample_mapped.log
+Kallisto	all_sections	SRR8668771_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668771_10K_subsample_mapped.log
+Kallisto	all_sections	SRR8668772_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668772_10K_subsample_mapped.log
+Kallisto	all_sections	SRR8668773_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668773_10K_subsample_mapped.log
+Kallisto	all_sections	SRR8668774_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668774_10K_subsample_mapped.log
+FastQC	all_sections	SRR8668755_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668755_10K_subsample_fastqc.zip
+FastQC	all_sections	SRR8668756_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668756_10K_subsample_fastqc.zip
+FastQC	all_sections	SRR8668757_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668757_10K_subsample_fastqc.zip
+FastQC	all_sections	SRR8668758_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668758_10K_subsample_fastqc.zip
+FastQC	all_sections	SRR8668759_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668759_10K_subsample_fastqc.zip
+FastQC	all_sections	SRR8668769_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668769_10K_subsample_fastqc.zip
+FastQC	all_sections	SRR8668771_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668771_10K_subsample_fastqc.zip
+FastQC	all_sections	SRR8668772_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668772_10K_subsample_fastqc.zip
+FastQC	all_sections	SRR8668773_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668773_10K_subsample_fastqc.zip
+FastQC	all_sections	SRR8668774_10K_subsample	/Users/Kaoru/Desktop/CAMB7140/raw_data/SRR8668774_10K_subsample_fastqc.zip
+FastQC	all_sections	fastq_full | SRR8668758	/Users/Kaoru/Desktop/CAMB7140/raw_data/fastq_full/SRR8668758_fastqc.zip
+FastQC	all_sections	fastq_full | SRR8668771	/Users/Kaoru/Desktop/CAMB7140/raw_data/fastq_full/SRR8668771_fastqc.zip
